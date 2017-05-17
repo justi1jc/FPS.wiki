@@ -10,7 +10,7 @@
 
 # Tentative roadmap:
  itch.io release
-   -V0.3 Interiors
-   -V0.4 Exteriors
-   -V0.5 Quest framework
-   -V0.5 Content for demo.
+* -V0.3 Interiors
+* -V0.4 Exteriors
+* -V0.5 Quest framework
+* -V0.5 Content for demo.
