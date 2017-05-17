@@ -1,0 +1,2 @@
+Potential Features
+Because feature roadmaps will be kept brief for the sake of frequent releases, many ideas will reside in a backlog of potential features. These features are not confirmed to be in production, nor even scheduled for production unless stated otherwise in a feature roadmap. 
