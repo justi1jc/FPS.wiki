@@ -1,6 +1,19 @@
 # Potential Features
 Because feature roadmaps will be kept brief for the sake of frequent releases, many ideas will reside in a backlog of potential features. These features are not confirmed to be in production, nor even scheduled for production unless stated otherwise in a feature roadmap. Each of these features serves as a brief proposal to be considered when creating new roadmaps.
 
+## Graphics Features
+
+### Item Models
+Some time spent in blender could produce a set of models to represent the game's base items. These models would initially have flat-color textures.
+
+## FPS Features
+
+### Custom Equip Keys
+By adding some menu logic, The player could assign an ability or item to one of four hotkeys(1-4 for keyboard, D-pad for controller). This would allow the player to rapidly switch between items in the middle of combat, or to select a combination of dual-wielding items with one key press.
+
+### Custom Use key
+By adding a bit more menu logic, the player could select what mode their custom keys were in. In "Equip" mode, the custom keys would work as described above. In "Use" mode, the player would retrieve the item in question and immediately use it. Whilst this is intended for magic use, it would also allow consuming healing items or using projectiles without having to have them equipped. 
+
 ## RPG Features
 
 ### Party System
