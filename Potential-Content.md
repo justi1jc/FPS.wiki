@@ -34,7 +34,7 @@ Mods/equipment:
 Internal magazines- Can fire up to 5/10 times before requiring a reload.
 Stripper Clips- Speeds up internal magazine reload significantly.
 External magazines- Can fire up to 10 times before requiring a reload
-(Automatic reload)[https://www.youtube.com/watch?v=U682yOpNafg]- Adds weight, reduces bolting time.
+[Automatic Reload](https://www.youtube.com/watch?v=U682yOpNafg)- Adds weight, reduces bolting time.
  
 
 ## Quest Content
