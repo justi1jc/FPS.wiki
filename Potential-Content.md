@@ -18,8 +18,7 @@ A two-handed firearm capable of firing once before requiring a lengthy reloading
 ### Muzzle-loading Pistol
 A one-handed firearm capable of firing once before a lengthy reload process. Short effective range, heavy, and high damage.
 
-### Muzzle-loading Pepperbox
-A two-handed firearm capable of firing 9 times before requiring a lengthy reload process(Roughly 9 times the length of a standard muzzle-loader).
+### [Six Barrel Flintlock Rifle](https://www.youtube.com/watch?v=zTz4aMle71I)- capable of firing 6 times before requiring a lengthy reload process(Roughly 6 times the length of a standard muzzle-loader).
 
 ### Percussion Revolving Rifle
 A two-handed firearm with 10-chambers. Can be reloaded by refilling individual chambers with cartridges and caps(Long press), or by swapping out cylinders(short press). Medium effective range, heavy, and high damage.
