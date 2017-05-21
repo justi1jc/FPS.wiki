@@ -3,8 +3,23 @@ This article exists to accumulate ideas for potential content additions that can
 
 ## Ranged Weapons
 
+### General firearm options
+Shortened barrel: Reduced range, damage, weight. Faster to aim by hip.
+Lengthened Barrel: Increased range, damage, weight. Slower to aim by hip.
+Light-weight stock: Reduced weight.
+Glow-sights: Sights illuminated at night.
+Scope: Magnification when aiming.
+Forward Grip: Greater stability, faster recovery from recoil.
+Bayonet: Melee mimics sword/knife stab.
+
+### Rock
+Budget weapon. Short range.
+
 ### Spear
 A two-handed melee weapon that can be thrown short distances.
+Options:
+Flint tip: Increased damage and penetration
+Copper tip: Increased damage and penetration
 
 ### Long Bow
 A two-handed ranged weapon capable of firing arrows medium range. The long draw requires a minimum strength to use effectively.
@@ -13,27 +28,37 @@ A two-handed ranged weapon capable of firing arrows medium range. The long draw 
 A two-handed ranged weapon capable of firing arrows medium range. The short draw and smaller size reduces weight and requires a lower minimum strength to use effectively.
 
 ### Muzzle-loading Rifle
-A two-handed firearm capable of firing once before requiring a lengthy reloading process. Short effective range, heavy, and high damage.
+A two-handed firearm capable of firing once before requiring a lengthy reloading process. Short effective range, heavy, and high damage. To use the rifle, one must first light the wick(reload button) that will be used in the match-lock firing mechanism. To prevent the wick from running out, the user snuffs it(reload button).
+Options:
+Flintlock mechanism- Wicks no longer needed.
 
 ### Muzzle-loading Pistol
 A one-handed firearm capable of firing once before a lengthy reload process. Short effective range, heavy, and high damage.
+Options:
+Second barrel: Double weight, double reload, double capacity.
 
-### [Six Barrel Flintlock Rifle](https://www.youtube.com/watch?v=zTz4aMle71I)- capable of firing 6 times before requiring a lengthy reload process(Roughly 6 times the length of a standard muzzle-loader).
+### [Six Barrel Flintlock Rifle](https://www.youtube.com/watch?v=zTz4aMle71I)
+A two-handed firearm capable of firing 6 times before requiring a lengthy reload process(Roughly 6 times the length of a standard muzzle-loader).
 
-### Percussion Revolving Rifle
-A two-handed firearm with 10-chambers. Can be reloaded by refilling individual chambers with cartridges and caps(Long press), or by swapping out cylinders(short press). Medium effective range, heavy, and high damage.
+### [Turret Revolver Rifle](https://www.youtube.com/watch?v=gSNQ5yhEMXs)
+A two-handed firearm with 7-chambers. Can be reloaded by refilling individual chambers with cartridges and caps(Long press), or by swapping out cylinders(short press). Medium effective range, heavy, and high damage. Critical failures cause all remaining chambers to fire simultaneously.
 
-### Revolving Pistol
-One-handed variant of rifle. Short range and light-weight.
+### Revolver Pistol
+One-handed six-shooter. Short range and light-weight.
+Options:
+Percussion caps: Reduced failure rate.
+
+### [Disk Pistol](https://www.forgottenweapons.com/w-b-mccartys-peculiar-revolver/)
+A single-handed semi-automatic firearm with 18-round capacity.
+
+### [Slide Bar Repeating Rifle](https://www.youtube.com/watch?v=GxNcjRf0O0o)
+A two-handed firearm using a bar of forward-facing chambers to fire consecutively. Each shot requires the bar be unlocked, slid to the next chamber, and locked again.
 
 ### Bolt-action Rifle
 A rifle firing a high-powered rimmed cartridge. Variable capacity. Long effective range(limited by optics), high damage and high penetration.
-
-Mods/equipment:
+Options:
 Internal magazines- Can fire up to 5/10 times before requiring a reload.
-Stripper Clips- Speeds up internal magazine reload significantly.
 External magazines- Can fire up to 10 times before requiring a reload
 [Automatic Reload](https://www.youtube.com/watch?v=U682yOpNafg)- Adds weight, reduces bolting time.
- 
 
 ## Quest Content
