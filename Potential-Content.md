@@ -30,7 +30,8 @@ A two-handed ranged weapon capable of firing arrows medium range. The short draw
 ### Muzzle-loading Rifle
 A two-handed firearm capable of firing once before requiring a lengthy reloading process. Short effective range, heavy, and high damage. To use the rifle, one must first light the wick(reload button) that will be used in the match-lock firing mechanism. To prevent the wick from running out, the user snuffs it(reload button).
 Options:
-Flintlock mechanism- Wicks no longer needed.
+Flintlock mechanism: Wicks no longer needed.
+Paper Cartridges: Faster reloading time.
 
 ### Muzzle-loading Pistol
 A one-handed firearm capable of firing once before a lengthy reload process. Short effective range, heavy, and high damage.
@@ -48,14 +49,34 @@ One-handed six-shooter. Short range and light-weight.
 Options:
 Percussion caps: Reduced failure rate.
 
-### [Disk Pistol](https://www.forgottenweapons.com/w-b-mccartys-peculiar-revolver/)
-A single-handed semi-automatic firearm with 18-round capacity.
-
 ### [Slide Bar Repeating Rifle](https://www.youtube.com/watch?v=GxNcjRf0O0o)
 A two-handed firearm using a bar of forward-facing chambers to fire consecutively. Each shot requires the bar be unlocked, slid to the next chamber, and locked again.
 
+### [Chain Pistol](https://www.youtube.com/watch?v=SgghWnZgJd0)
+A two-handed firearm using a series of forty chambers riding connected to an internal chain. Each chamber must be reloaded individually. Short range. Failing to reload a chamber fires the weapon.
+Options:
+Chain swap window: Reload by swapping a spent chain for a loaded chain.
+
+### [Air Rifle](https://www.youtube.com/watch?v=2dZLeEUE940)
+A semi-automatic two-handed air-propelled repeater capable of firing 30 balls stored in a tube-magazine. Once the weapon is emptied, the air tank located in the stock is depleted.
+Options:
+Large tank: Air will last for 60 shots.
+Removable tube: Tubes can be swapped for reload.
+Dual Tube: Tube allows one fast reload.
+
+### Chain Rifle
+A two-handed version of the chain pistol at exceedingly larger size in order to support a longer chain of larger chambers. Medium range. Each chamber must be loaded individually. Failing to reload a chamber fires the weapon.
+Options:
+Chain swap window: Reload by swapping a spent chain for a loaded chain.
+
+### [Lever Rifle](https://www.youtube.com/watch?v=F5q93mLa8sk)
+A two-handed firearm that fires metal cartridges stored in a 6 round magazine tube. The weapon's lever must be cocked after every shot, and cartridges must be reloaded individually. 
+
+### [Disk Pistol](https://www.forgottenweapons.com/w-b-mccartys-peculiar-revolver/)
+A single-handed semi-automatic firearm with capacity for 18 metal cartridges. Must be reloaded one cartridge at a time.
+
 ### Bolt-action Rifle
-A rifle firing a high-powered rimmed cartridge. Variable capacity. Long effective range(limited by optics), high damage and high penetration.
+A rifle firing a high-powered metal cartridge. Variable capacity. Long effective range(limited by optics), high damage and high penetration.
 Options:
 Internal magazines- Can fire up to 5/10 times before requiring a reload.
 External magazines- Can fire up to 10 times before requiring a reload
