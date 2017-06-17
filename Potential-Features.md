@@ -1,6 +1,13 @@
 # Potential Features
 Because feature roadmaps will be kept brief for the sake of frequent releases, many ideas will reside in a backlog of potential features. These features are not confirmed to be in production, nor even scheduled for production unless stated otherwise in a feature roadmap. Each of these features serves as a brief proposal to be considered when creating new roadmaps.
 
+## Arena Modes
+It may make sense to add arcade-like gamemodes that emphasize the combat mechanics in the interest of creating a vehicle for testing and balancing. In lieu of generating a map, the arena modes would utilize static Unity scenes with spawn points spread around the map.
+
+### Arena DeathMatch
+Players spawn onto the map along with enemies. Dead players will respawn on the map. At the end of a time limit the player with the highest number of kills wins.
+
+
 ## Graphics Features
 
 ### Item Models
