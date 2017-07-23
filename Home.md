@@ -3,7 +3,7 @@
  This is boiler-plate code for an open-world first-person shooter game.
 
 # Strategy:
- I aim to complete a tech demo containing all essential features necessary for compelling gameplay. Following the completion of the tech demo, I plan to create enough content for a short campaign and a handful of side quests.
+ I aim to complete a tech demo containing all essential features necessary for compelling gameplay. Following the completion of the tech demo, I plan to create enough content to transition from tech demo to playable game.
 
 # Tentative roadmap:
 0.5.X- FPS Features Update
