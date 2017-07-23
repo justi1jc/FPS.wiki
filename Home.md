@@ -3,16 +3,11 @@
  This is boiler-plate code for an open-world first-person shooter game.
 
 # Strategy:
- I aim to assemble a minimally-viable feature-complete version of the game.
- I then aim to improve the user-experience by revisiting existing features.
- After this stage, my aim will be to provide compelling assets to immerse the
- player in a rich game world.
+ I aim to complete a tech demo containing all essential features necessary for compelling gameplay. Following the completion of the tech demo, I plan to create enough content for a short campaign and a handful of side quests.
 
 # Tentative roadmap:
- itch.io release
-* -V0.3 Interiors
-* -V0.4 Exteriors
-* -V0.5 Quest framework
-* -V0.5 Content for demo.
+0.5.X- FPS Features Update
+0.6.X- World features Update
+0.7.X- RPG Features update
 
 # [Feature/Content backlog](https://github.com/justi1jc/FPS/wiki/Backlog)
