@@ -47,10 +47,11 @@ The backlog contains items that can be added to future updates.
 * Clothing-based inventory
 
 ## AI
+* Differentiate between enemies, allies, and non-combatants.
 * "Patrol" mode- Moves about the map searching for enemies.
 * "Hold the line" mode- Finds cover and remains stationary.
 * "Follower" mode - Follows player and listens to orders.
-* "Wander" mode
+* "Wander" mode- Moves to random positions slowly.
 * "Phalanx" mode
 
 ## Orders ability
