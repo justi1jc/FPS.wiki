@@ -24,7 +24,6 @@ The backlog contains items that can be added to future updates.
 * Aim with iron sights
 
 ## Arena Mode
-* Score count
 * Despawn dropped weapons
 * Teams
 * No respawn gamemode
