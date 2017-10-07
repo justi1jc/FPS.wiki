@@ -12,3 +12,4 @@ The current goal for this project is to implement the three aspects of core game
 * Roleplaying gameplay(0.7.X)
 
 # Misc pages
+* [Weapons](https://github.com/justi1jc/FPS/wiki/Weapons)
