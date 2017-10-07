@@ -11,7 +11,7 @@ The spell crystal serving as the muzzle of this weapon casts a deadly fireball s
 ## Caster Pistol
 ![caster_piston.png](https://www.dropbox.com/s/vdspabf3z04gtt6/caster_pistol.png?raw=1)
 
-Based on the same technology inside the caster rifle, the caster pistol features a much smaller spell crystal. The smaller crystal can cast a faster, weaker fireball. The caster pistol uses a smaller mana cells and magazines than the caster rifle.
+Based on the same technology inside the caster rifle, the caster pistol features a much smaller spell crystal. The smaller crystal can cast a weaker fireball at a faster rate. The caster pistol uses a smaller mana cells and magazines than the caster rifle.
 
 
 # Ballistic Weapons
