@@ -15,6 +15,7 @@ Based on the same technology inside the caster rifle, the caster pistol features
 ## Auto Rifle
 This rifle utilizes escaping gas from each shot to eject the spent casing and load a fresh cartridge. High-powered and semi-automatic, this weapon was designed to provide sufficient penetration to break hardened body armor and kill non-human targets.
 
+![auto_pistol.jpg](https://www.dropbox.com/s/7hf2s1tz4gqd323/auto_pistol.png?raw=1)
 ## Auto Pistol
 With a smaller, stubbier cartridge than the auto rifle, the auto pistol provides lethal firepower in a small package.
 
